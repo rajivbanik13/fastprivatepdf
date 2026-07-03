@@ -120,4 +120,4 @@ Free to use. Not open source — proprietary codebase.
 
 ---
 
-*Built by [@rajivbanik](https://github.com/rajivbanik) · [fastprivatepdf.com](https://fastprivatepdf.com)*
+*Built by [@rajivbanik13](https://github.com/rajivbanik13) · [fastprivatepdf.com](https://fastprivatepdf.com)*
